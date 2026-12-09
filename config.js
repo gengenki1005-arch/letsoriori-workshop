@@ -12,9 +12,9 @@ window.SITE_CONFIG = {
     addressJa: "〒101-0025 東京都千代田区神田佐久間町4-6 齋田ビル",
     price: 3500,
     capacity: 20,
-    bookingStatus: "Reservations opening soon",
-    bookingStatusJa: "予約受付準備中",
-    bookingUrl: "",
+    bookingStatus: "Book via Peatix",
+    bookingStatusJa: "Peatixで予約",
+    bookingUrl: "https://peatix.com/event/5311605",
     deadline: "Card, PayPal, and bank transfer: until 13:00 on the event date. Convenience store / ATM: one day before the event.",
     deadlineJa: "クレジットカード・PayPal・銀行振込：当日13:00まで。コンビニ／ATM：開催日の1日前（前日）まで。"
   },
