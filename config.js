@@ -15,7 +15,8 @@ window.SITE_CONFIG = {
     bookingStatus: "Reservations opening soon",
     bookingStatusJa: "予約受付準備中",
     bookingUrl: "",
-    deadline: "One day before the event"
+    deadline: "Card, PayPal, and bank transfer: until 13:00 on the event date. Convenience store / ATM: one day before the event.",
+    deadlineJa: "クレジットカード・PayPal・銀行振込：当日13:00まで。コンビニ／ATM：開催日の1日前（前日）まで。"
   },
   contact: {
     email: "tanakagen659@gmail.com",
