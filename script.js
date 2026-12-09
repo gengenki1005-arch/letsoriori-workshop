@@ -1,6 +1,5 @@
 (function(){
 const config=window.SITE_CONFIG;
-const bookingModal=document.getElementById("bookingModal");
 const langButton=document.querySelector(".language-button");
 const menuButton=document.querySelector(".menu-button");
 const nav=document.querySelector(".main-nav");
@@ -45,7 +44,7 @@ function syncScheduleDisclosureLabel(){const button=document.querySelector(".sch
 function initScheduleDisclosure(){const button=document.querySelector(".schedule-toggle");const panel=document.getElementById("scheduleDetails");const inner=panel.querySelector(".schedule-disclosure-inner");button.addEventListener("click",()=>{const expanded=button.getAttribute("aria-expanded")!=="true";panel.classList.toggle("is-expanded",expanded);panel.setAttribute("aria-hidden",String(!expanded));inner.inert=!expanded;button.setAttribute("aria-expanded",String(expanded));syncScheduleDisclosureLabel()})}
 function syncFaqToggle(){const button=document.querySelector(".faq-toggle");const expanded=button.getAttribute("aria-expanded")==="true";button.textContent=translations[language][expanded?"faqShowLess":"faqShowMore"]}
 function initFaqDisclosure(){const list=document.getElementById("faqList");const button=document.querySelector(".faq-toggle");button.addEventListener("click",()=>{const expanded=button.getAttribute("aria-expanded")!=="true";list.classList.toggle("is-collapsed",!expanded);button.setAttribute("aria-expanded",String(expanded));if(!expanded)list.querySelectorAll("details:nth-child(n+4)").forEach(item=>{item.open=false});syncFaqToggle()})}
-document.querySelectorAll(".js-book").forEach(button=>button.addEventListener("click",()=>{if(config.workshop.bookingUrl){window.open(config.workshop.bookingUrl,"_blank","noopener")}else bookingModal.showModal()}));
+document.querySelectorAll("a.js-book").forEach(link=>{link.href=config.workshop.bookingUrl;link.target="_blank";link.rel="noopener noreferrer"});
 document.querySelectorAll(".modal-close").forEach(button=>button.addEventListener("click",()=>button.closest("dialog").close()));
 document.querySelectorAll(".js-ar").forEach(button=>button.addEventListener("click",()=>{if(config.ar.url)window.open(config.ar.url,"_blank","noopener");else alert("The AR feature is not implemented yet. This page is an experience preview.")}));
 menuButton.addEventListener("click",()=>{const open=menuButton.getAttribute("aria-expanded")==="true";menuButton.setAttribute("aria-expanded",String(!open));nav.classList.toggle("open",!open);document.body.classList.toggle("menu-open",!open)});
